@@ -57,15 +57,18 @@
 ## 目录结构
 
 ```
-troll-skill/
-├── SKILL.md                    # 主技能定义
+gang-skill/
+├── SKILL.md                    # 主技能定义（骨架、决策规则、输出契约、路由表）
 ├── CLAUDE.md                   # Claude Code 上下文
 ├── README.md                   # 本文件
 ├── REFERENCES.md               # 参考文档索引
 └── references/
-    ├── logical-fallacies.md    # 逻辑谬误图谱
-    └── argumentation-framework.md  # 论证分析框架
+    ├── logical-fallacies.md        # 逻辑谬误图谱
+    ├── argumentation-framework.md  # 论证分析框架 + 六维质疑详细清单
+    └── deep-questioning.md         # 深度追问指南（八层详解 + 问题库）
 ```
+
+SKILL.md 保持精简，详细内容按需加载——它包含一张路由表，告诉模型在什么时机读取哪个参考文件。
 
 ## 理论基础
 
@@ -74,7 +77,7 @@ troll-skill/
 ## 安装
 
 ```bash
-npx skills add ai4next/troll-skill
+npx skills add ai4next/gang-skill
 ```
 
 ## 许可
